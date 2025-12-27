@@ -1,0 +1,4 @@
+# site.yml is the main entry point for your entire Ansible configuration.
+# It does not contain low-level tasks — it orchestrates roles and other playbooks.
+# What runs where? — not how does it run?
+# No environment logic inside site.yml

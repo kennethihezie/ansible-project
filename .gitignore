@@ -1,0 +1,83 @@
+# =========================
+# Ansible runtime artifacts
+# =========================
+*.retry
+*.log
+*.pid
+
+# =========================
+# Secrets & sensitive data
+# =========================
+vault/*.yml
+vault/*.yaml
+!vault/README.md
+
+# Or if you encrypt but still want to ignore decrypted versions
+vault/*_plain.yml
+
+# =========================
+# Environment-specific files
+# =========================
+inventory/**/hosts.ini
+inventory/**/hosts.local.yml
+
+# =========================
+# Python / tooling
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# =========================
+# Molecule / Testing
+# =========================
+.molecule/
+.molecule.yml
+.cache/
+.pytest_cache/
+coverage.xml
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Terraform (if used together)
+# =========================
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# =========================
+# Temporary / generated
+# =========================
+tmp/
+build/
+dist/
+
+# =========================
+# Logs
+# =========================
+logs/
+*.out
+
+# =========================
+# CI artifacts
+# =========================
+reports/
+junit.xml
